@@ -26,6 +26,7 @@ export type Database = {
           used: boolean
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -59,6 +60,7 @@ export type Database = {
           updated_at: string
           usage_count: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           field_name: string
@@ -87,6 +89,7 @@ export type Database = {
           id: string
           user_email: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_id: string
@@ -113,17 +116,18 @@ export type Database = {
           completed: boolean
           created_at: string
           email: string
-          form_data: Json
+          form_data: NonNullable<Json>
           id: string
           tags: string[] | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           attempt_number?: number
           completed?: boolean
           created_at?: string
           email: string
-          form_data?: Json
+          form_data?: NonNullable<Json>
           id?: string
           tags?: string[] | null
           updated_at?: string
@@ -133,7 +137,7 @@ export type Database = {
           completed?: boolean
           created_at?: string
           email?: string
-          form_data?: Json
+          form_data?: NonNullable<Json>
           id?: string
           tags?: string[] | null
           updated_at?: string
@@ -151,6 +155,7 @@ export type Database = {
           user_agent: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email?: string | null
@@ -181,6 +186,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -204,6 +210,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -231,7 +238,10 @@ export type Database = {
         Args: { check_email: string }
         Returns: boolean
       }
-      cleanup_expired_temp_keys: { Args: never; Returns: undefined }
+      cleanup_expired_temp_keys: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       detect_suspicious_activity: {
         Args: { check_email: string; time_window_minutes?: number }
         Returns: boolean
@@ -257,7 +267,10 @@ export type Database = {
         }
         Returns: boolean
       }
-      is_admin_authenticated: { Args: never; Returns: boolean }
+      is_admin_authenticated: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
       log_admin_access: { Args: { admin_email: string }; Returns: undefined }
       log_security_event: {
         Args: {
