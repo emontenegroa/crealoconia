@@ -1,6 +1,6 @@
 const steps = [
   { n: '01', t: 'Tú nos cuentas sobre tu práctica', d: 'Un formulario corto, conversacional, en 10 minutos. Sin tecnicismos.' },
-  { n: '02', t: 'Nosotros creamos tu página con IA', d: 'En 48 horas la tienes lista para revisar: textos, diseño y SEO básico incluido.' },
+  { n: '02', t: 'Nosotros creamos tu página con IA', d: 'En 24 horas la tienes lista para revisar: textos, diseño y SEO básico incluido.' },
   { n: '03', t: 'Tú empiezas a recibir consultas', d: 'Compartes el link y empiezan a llegar pacientes y clientes nuevos. Solos.' },
 ];
 

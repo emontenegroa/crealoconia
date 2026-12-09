@@ -8,7 +8,7 @@ export default function FinalCta({ onCta }: { onCta: () => void }) {
           Cada día sin página profesional es un cliente que fue a otro lado.
         </h2>
         <p className="reveal mt-8 text-lg sm:text-xl text-muted-foreground max-w-2xl">
-          Ponle fin a eso hoy. En 48 horas ya tienes tu presencia online lista para Google y para clientes.
+          Ponle fin a eso hoy. En 24 horas ya tienes tu presencia online lista para Google y para clientes.
         </p>
 
         <button

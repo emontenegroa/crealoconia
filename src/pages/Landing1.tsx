@@ -52,7 +52,7 @@ const FeatureCardsAnimadas = ({ features }: { features: Feature[] }) => {
             <motion.div
               key={index}
               variants={{
-                hidden: { opacity: 0, y: 60, scale: 0.92 },
+                hidden: { opacity: 1, y: 40, scale: 0.96 },
                 show: {
                   opacity: 1,
                   y: 0,
@@ -101,7 +101,7 @@ const SeccionBeneficios = ({ benefits }: { benefits: Feature[] }) => {
             <motion.div
               key={index}
               variants={{
-                hidden: { opacity: 0, y: 60, scale: 0.92, filter: "blur(8px)" },
+                hidden: { opacity: 1, y: 40, scale: 0.96, filter: "blur(0px)" },
                 show: {
                   opacity: 1,
                   y: 0,
@@ -226,7 +226,7 @@ const Landing1 = () => {
   }, {
     icon: CreditCard,
     title: "Pago Único",
-    description: "Sin suscripciones mensuales ocultas. Pagas por tu activo digital una sola vez."
+    description: "Sin costos ocultos. Pagas tu sitio una sola vez."
   }];
   const benefitsSection = [{
     icon: Settings,
@@ -246,27 +246,31 @@ const Landing1 = () => {
     icon: Image,
     title: "IA Generadora de Imágenes",
     description: "Crea imágenes profesionales para anuncios y redes sociales sin contratar diseñador.",
-    highlight: "Alta conversión"
+    highlight: "Alta conversión",
+    example: "Ej: “Crea una imagen para anunciar mi taller de abril en Instagram.”"
   }, {
     icon: PenTool,
     title: "IA Copywriter",
     description: "Textos persuasivos que venden: anuncios, emails, posts y páginas de venta.",
-    highlight: "Textos que convierten"
+    highlight: "Textos que convierten",
+    example: "Ej: “Escribe un correo para invitar a mis ex clientes a una nueva sesión.”"
   }, {
     icon: Target,
     title: "IA Estratega de Campañas",
     description: "Diseña campañas publicitarias optimizadas con segmentación y retargeting incluido.",
-    highlight: "Facebook & Instagram Ads"
+    highlight: "Facebook & Instagram Ads",
+    example: "Ej: “Arma una campaña de $50.000 para conseguir consultas en Santiago.”"
   }, {
     icon: Megaphone,
     title: "IA de Contenido Viral",
     description: "Genera posts, reels, stories y contenido optimizado para cada plataforma.",
-    highlight: "Redes sociales"
+    highlight: "Redes sociales",
+    example: "Ej: “Dame 5 ideas de reels sobre las dudas que más me hacen mis clientes.”"
   }];
   return <div className="min-h-screen bg-background">
       <SeoHead
-        title="Crea tu Sitio Web con IA en Chile | CrealoconIA"
-        description="CrealoconIA crea tu sitio web profesional con inteligencia artificial en 24 horas. Para emprendedores, coaches y pymes en Chile. Mentoría 1:1 incluida."
+        title="Tu Sitio Web con IA en 24 horas · $490.000 | CrealoconIA"
+        description="Tu sitio web profesional con IA en 24 horas por $490.000 CLP pago único: web, 4 asistentes de marketing IA, dominio y primer año de hosting. Primero lo ves, después pagas."
         path="/"
       />
       {/* Navbar */}
@@ -292,7 +296,7 @@ const Landing1 = () => {
               </Button>
               <Button 
                 className="bg-foreground text-background hover:bg-foreground/90 text-sm px-5"
-                onClick={() => window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%204%20horas%3F', '_blank')}
+                onClick={() => window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%2024%20horas%3F', '_blank')}
               >
                 Hablemos
               </Button>
@@ -309,7 +313,7 @@ const Landing1 = () => {
         <div className="bg-primary/5 border-b border-primary/10 py-3">
           <div className="container mx-auto px-6 text-center">
             <p className="text-sm text-muted-foreground">
-              <span className="font-semibold text-foreground">Únete a los +12 negocios</span> que ya tienen su sitio con IA —{" "}
+              <span className="font-semibold text-foreground">+12 negocios ya tienen su sitio con IA</span> —{" "}
               <a href="/clientes" className="text-primary hover:underline font-medium inline-flex items-center gap-1">
                 Ver proyectos reales →
               </a>
@@ -341,7 +345,7 @@ const Landing1 = () => {
                   <br />
                   <WordReveal as="span" text="Lanza tu Web Profesional en" delay={0.2} className="text-foreground" />
                   <span className="text-foreground">&nbsp;</span>
-                  <WordReveal as="span" text="4 Horas," delay={0.55} className="text-gradient-primary" />
+                  <WordReveal as="span" text="24 Horas," delay={0.55} className="text-gradient-primary" />
                   <br />
                   <WordReveal as="span" text="No en 4 Meses." delay={0.8} className="text-foreground" />
                 </h1>
@@ -354,25 +358,6 @@ const Landing1 = () => {
                 >
                   Utilizamos inteligencia artificial para capturar tu esencia y construir una presencia digital de alto impacto sin complicaciones técnicas.
                 </motion.p>
-              </motion.div>
-
-              {/* Social Proof */}
-              <motion.div variants={heroItem} className="flex items-center gap-4">
-                <div className="flex -space-x-3">
-                  {[1, 2, 3].map((i) => <div key={i} className="w-10 h-10 rounded-full bg-secondary border-2 border-background flex items-center justify-center">
-                      <User className="w-5 h-5 text-muted-foreground" />
-                    </div>)}
-                  <div className="w-10 h-10 rounded-full bg-primary/20 border-2 border-background flex items-center justify-center">
-                    <span className="text-xs font-bold text-primary">+150</span>
-                  </div>
-                </div>
-                <div>
-                  <p className="text-sm font-semibold text-foreground">Profesionales activos</p>
-                  <div className="flex items-center gap-1">
-                    {[1, 2, 3, 4, 5].map((i) => <Star key={i} className="w-4 h-4 fill-primary text-primary" />)}
-                    <span className="text-sm text-muted-foreground ml-1">(4.9/5)</span>
-                  </div>
-                </div>
               </motion.div>
 
               {/* Feature Pills */}
@@ -499,7 +484,7 @@ const Landing1 = () => {
           <motion.div
             key={index}
             variants={{
-              hidden: { opacity: 0, y: 60, scale: 0.9 },
+              hidden: { opacity: 1, y: 40, scale: 0.96 },
               show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.55, ease: [0.16, 1, 0.3, 1] } },
             }}
             whileHover={{ y: -8 }}
@@ -520,6 +505,9 @@ const Landing1 = () => {
                   <p className="text-sm text-muted-foreground leading-relaxed">
                     {tool.description}
                   </p>
+                  <p className="mt-4 text-sm text-foreground/80 bg-secondary rounded-lg p-3 leading-relaxed">
+                    {tool.example}
+                  </p>
                 </div>
               </motion.div>
           )}
@@ -532,7 +520,7 @@ const Landing1 = () => {
             <div className="flex flex-wrap justify-center gap-4">
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <CheckCircle className="w-4 h-4 text-primary" />
-                <span>Sin suscripciones</span>
+                <span>Sin costos ocultos</span>
               </div>
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <CheckCircle className="w-4 h-4 text-primary" />
@@ -553,9 +541,9 @@ const Landing1 = () => {
           <div className="max-w-2xl mx-auto text-center">
             <div className="bg-card border border-primary/30 rounded-2xl p-8 md:p-12 shadow-lg shadow-primary/10">
               <span className="text-sm font-semibold text-primary uppercase tracking-wider mb-4 block">Inversión única</span>
-              <div className="text-5xl md:text-6xl font-bold text-foreground mb-4">$390.000 <span className="text-2xl text-muted-foreground font-normal">CLP</span></div>
+              <div className="text-5xl md:text-6xl font-bold text-foreground mb-4">$490.000 <span className="text-2xl text-muted-foreground font-normal">CLP</span></div>
               <p className="text-muted-foreground text-lg mb-6">
-                Incluye sitio web profesional + Asistente IA personalizado para tu negocio + dominio + hosting 2 años. Sin costos ocultos. Sin suscripciones.
+                Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000. Sin costos ocultos.
               </p>
               <div className="bg-primary/10 border border-primary/20 rounded-xl p-4">
                 <p className="text-primary font-semibold">

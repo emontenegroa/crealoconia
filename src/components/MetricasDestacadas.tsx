@@ -16,7 +16,7 @@ interface Metrica {
 const metricas: Metrica[] = [
   { valor: 50, sufijo: "+", label: "Sitios y apps entregados" },
   { valor: 12, sufijo: "+", label: "Negocios con web IA activa" },
-  { valor: 4, sufijo: "h", label: "Tiempo de lanzamiento" },
+  { valor: 24, sufijo: "h", label: "Tiempo de lanzamiento" },
   { valor: 100, sufijo: "%", label: "Construido con IA + humano" },
 ];
 
@@ -26,7 +26,7 @@ function MetricaItem({ m, index }: { m: Metrica; index: number }) {
     <motion.div
       className="text-center"
       variants={{
-        hidden: { opacity: 0, y: 40, scale: 0.7 },
+        hidden: { opacity: 1, y: 30, scale: 0.9 },
         show: {
           opacity: 1,
           y: 0,

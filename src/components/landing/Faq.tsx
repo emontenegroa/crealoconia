@@ -3,7 +3,7 @@ import { Plus, Minus } from 'lucide-react';
 
 const faqs = [
   { q: '¿Y si no sé nada de tecnología?', a: 'No necesitas saber nada. Tú respondes preguntas simples sobre tu práctica y nosotros nos encargamos del 100% técnico: diseño, textos, dominio y publicación.' },
-  { q: '¿Cuánto tiempo me va a tomar?', a: '10 minutos para contarnos sobre ti. Nada más. El resto lo hacemos nosotros y te entregamos tu sitio listo en 48 horas.' },
+  { q: '¿Cuánto tiempo me va a tomar?', a: '10 minutos para contarnos sobre ti. Nada más. El resto lo hacemos nosotros y te entregamos tu sitio listo en 24 horas.' },
   { q: '¿Y si no me gusta cómo quedó?', a: 'Te hacemos los cambios que necesites hasta que estés feliz. Si aun así no te convence, no pagas. Cero riesgo.' },
   { q: '¿Funciona para mi tipo de práctica?', a: 'Sí. Lo hemos hecho para psicólogos, abogados, coaches, consultores, nutricionistas, terapeutas y profesionales independientes de todo tipo.' },
 ];

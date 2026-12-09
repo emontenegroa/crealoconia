@@ -19,7 +19,7 @@ export function Reveal({
   return (
     <motion.div
       className={className}
-      initial={reduce ? false : { opacity: 0, y }}
+      initial={reduce ? false : { opacity: 1, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.7, ease: EASE, delay }}
@@ -34,7 +34,7 @@ const groupVariants: Variants = {
   show: { transition: { staggerChildren: 0.12 } },
 };
 const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 48 },
+  hidden: { opacity: 1, y: 48 },
   show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
 };
 

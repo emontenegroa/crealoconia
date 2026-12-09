@@ -5,7 +5,7 @@ const features = [
   'Apareces en Google (SEO básico incluido)',
   'Formulario de contacto + WhatsApp directo',
   'Diseño impecable en celular y desktop',
-  'Lista para mostrar en 48 horas',
+  'Lista para mostrar en 24 horas',
   'Sin contratos, sin letra chica, sin sorpresas',
 ];
 
@@ -38,12 +38,12 @@ export default function Offer({ onCta }: { onCta: () => void }) {
             </ul>
 
             <div className="flex items-baseline gap-3 mb-2">
-              <span className="text-muted-foreground line-through text-lg">$590.000</span>
               <span className="font-display font-bold text-4xl sm:text-5xl text-primary tabular-nums">
-                $390.000
+                $490.000
               </span>
               <span className="text-sm text-muted-foreground">CLP · pago único</span>
             </div>
+            <p className="text-sm text-muted-foreground mb-4">Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.</p>
             <p className="text-sm text-muted-foreground mb-8">
               ⚠ Solo <span className="text-foreground font-medium">5 lugares</span> disponibles esta semana.
             </p>

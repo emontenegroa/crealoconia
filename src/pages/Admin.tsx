@@ -516,20 +516,20 @@ Recuerda: seleccionamos algunos proyectos y les creamos una propuesta 100% funci
 
 👉 Si el sitio te convence y decides publicarlo, avanzamos con una sesión de ajustes y la puesta en línea en un dominio propio (.com o .cl).
 
-Esa sesión, junto con la publicación, tiene un valor de $197.000 CLP.
+Esa sesión, junto con la publicación, tiene un valor de $490.000 CLP, pago único.
 (El valor no incluye el dominio, ya que depende del proveedor que elijas).
 
 👉 Completa tu formulario aquí: crealoconia.com
 
-Si tienes dudas, escríbeme directo a mi WhatsApp: +56 9 6279 1772.
+Si tienes dudas, escríbeme directo a mi WhatsApp: +56 9 4548 7423.
 
 ✅ Da el paso ahora, completa tu información y asegura tu sitio.
 
 Un saludo,
 Esteban Montenegro
 Fundador de CrealoconIA
-📲 WhatsApp: +56 9 6279 1772
-📲 WhatsApp: +56 9 6279 1772`);
+📲 WhatsApp: +56 9 4548 7423
+📲 WhatsApp: +56 9 4548 7423`);
     } else if (type === 'proposal') {
       setCustomEmailSubject('Tu propuesta de sitio web está lista 🚀');
       setCustomEmailContent(`Hola 👋🏻 ${submission.form_data?.marca || submission.email},
@@ -541,20 +541,20 @@ Revisamos tus respuestas en Crealoconia y vimos un gran potencial en tu proyecto
 	2.	Si te gusta y aceptas el sitio, hacemos una sesión de ajustes para dejarlo exactamente como lo necesitas (textos, fotos, colores).
 	3.	En esa misma sesión publicamos tu web en tu propio dominio (.com o .cl).
 
-La inversión es de $197.000 CLP por 2 años, lo que incluye la sesión personalizada y la publicación en tu dominio.
+La inversión es de $490.000 CLP, pago único. Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.
 (El costo del dominio depende del proveedor que elijas).
 
 Con Crealoconia obtienes una herramienta profesional, rápida y sin complicaciones técnicas.
 
 👉 Para avanzar, solo responde este correo diciendo "Sí, quiero mi sitio" y damos el vamos.
-📲 Si prefieres, también puedes escribirme directo a mi WhatsApp: +56 9 6279 1772.
+📲 Si prefieres, también puedes escribirme directo a mi WhatsApp: +56 9 4548 7423.
 
 ✅ Da el paso ahora y asegura tu sitio.
 
 Un saludo,
 Esteban Montenegro
 Fundador de CrealoconIA
-📲 WhatsApp: +56 9 6279 1772`);
+📲 WhatsApp: +56 9 4548 7423`);
     } else {
       setCustomEmailSubject('');
       setCustomEmailContent('');

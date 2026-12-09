@@ -17,7 +17,7 @@ export default function Hero({ onPrimary }: { onPrimary: () => void }) {
 
           <p className="reveal mt-8 text-lg sm:text-xl text-muted-foreground max-w-2xl leading-relaxed">
             Te entregamos una página profesional, lista para Google y para captar
-            clientes <span className="text-foreground font-medium">en menos de 48 horas</span>.
+            clientes <span className="text-foreground font-medium">en 24 horas</span>.
             Sin saber nada de tecnología. Sin agencias. Sin meses de espera.
           </p>
 
@@ -38,9 +38,9 @@ export default function Hero({ onPrimary }: { onPrimary: () => void }) {
           </div>
 
           <div className="reveal mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-muted-foreground">
-            <span><span className="text-foreground font-semibold">+200</span> profesionales</span>
+            <span><span className="text-foreground font-semibold">+12 negocios</span> ya tienen su sitio con IA</span>
             <span className="hidden sm:inline opacity-30">·</span>
-            <span>Lista en <span className="text-foreground font-semibold">48 horas</span></span>
+            <span>Lista en <span className="text-foreground font-semibold">24 horas</span></span>
             <span className="hidden sm:inline opacity-30">·</span>
             <span>Sin código</span>
             <span className="hidden sm:inline opacity-30">·</span>

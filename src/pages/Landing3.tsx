@@ -192,10 +192,7 @@ const Landing3 = () => {
             <p className="text-muted-foreground mb-4 text-base md:text-lg">
               La mentoría para crear y lanzar tu web es <strong className="text-foreground">sin costo al agendar</strong>.
             </p>
-            <p className="text-muted-foreground mb-4 text-base md:text-lg">El pago de $390.000 CLP (web + dominio + hosting 2 años + Asistentes de IA + Mentoría personalizada) se realiza durante la sesión, mediante un enlace de pago seguro.
-              <strong className="text-foreground text-xl">$390.000 CLP</strong> (web + dominio + hosting 2 años + mentoría personalizada) 
-              se realiza <strong className="text-foreground">durante la sesión</strong>, mediante un enlace de pago seguro.
-            </p>
+            <p className="text-muted-foreground mb-4 text-base md:text-lg">El pago de <strong className="text-foreground text-xl">$490.000 CLP</strong> (pago único) se realiza <strong className="text-foreground">durante la sesión</strong>, mediante un enlace de pago seguro. Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.</p>
             <p className="text-muted-foreground text-base md:text-lg">
               Esto permite que primero veas tu página web creada y optimizada en vivo, y solo después decidas avanzar.
             </p>

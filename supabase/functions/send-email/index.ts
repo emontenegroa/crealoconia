@@ -297,7 +297,7 @@ const handler = async (req: Request): Promise<Response> => {
                   👉 Si el sitio te convence y decides publicarlo, avanzamos con una sesión de ajustes y la puesta en línea en un dominio propio (.com o .cl).
                 </p>
                 <p style="color: #92400e; font-size: 16px; margin: 0 0 8px 0;">
-                  Esa sesión, junto con la publicación, tiene un valor de <strong>$197.000 CLP</strong>.
+                  Esa sesión, junto con la publicación, tiene un valor de <strong>$490.000 CLP</strong>, pago único.
                 </p>
                 <p style="color: #92400e; font-size: 14px; margin: 0; font-style: italic;">
                   (El valor no incluye el dominio, ya que depende del proveedor que elijas).
@@ -365,7 +365,7 @@ const handler = async (req: Request): Promise<Response> => {
 
               <div style="background: #fef3c7; border: 1px solid #f59e0b; border-radius: 8px; padding: 24px; margin: 24px 0;">
                 <p style="color: #92400e; font-size: 16px; font-weight: 600; margin: 0 0 12px 0;">
-                  La inversión es de $197.000 CLP por 2 años, lo que incluye la sesión personalizada y la publicación en tu dominio.
+                  La inversión es de $490.000 CLP, pago único. Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.
                 </p>
                 <p style="color: #92400e; font-size: 14px; margin: 0; font-style: italic;">
                   (El costo del dominio depende del proveedor que elijas).
@@ -569,7 +569,7 @@ const handler = async (req: Request): Promise<Response> => {
                   La sesión de publicación incluye:
                 </h3>
                 <p style="color: #059669; font-size: 18px; font-weight: 600; margin: 0 0 16px 0;">
-                  Inversión total: $197.000 CLP
+                  Inversión total: $490.000 CLP (pago único)
                 </p>
                 <ul style="color: #4b5563; font-size: 16px; line-height: 1.6; margin: 0; padding-left: 20px;">
                   <li style="margin-bottom: 8px;">✅ Modificaciones de textos - Ajustamos todo el copy a tu gusto</li>

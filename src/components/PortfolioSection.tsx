@@ -99,7 +99,7 @@ const PortfolioSection = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-6">
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-              Entrega en 4 horas
+              Entrega en 24 horas
             </div>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <div className="w-2 h-2 bg-blue-500 rounded-full"></div>

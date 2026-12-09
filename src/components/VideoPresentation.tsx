@@ -81,7 +81,7 @@ const slides: Slide[] = [
       "50+ páginas web creadas",
       "24 horas tiempo de entrega",
       "100% potenciado con IA",
-      "$197.000 CLP inversión única"
+      "$490.000 CLP pago único"
     ],
     gradient: "from-cyan-600 via-blue-600 to-purple-600",
     duration: 4000
@@ -261,7 +261,7 @@ const VideoPresentation = () => {
                 { icon: Users, value: "50+", label: "Páginas creadas" },
                 { icon: Clock, value: "24h", label: "Tiempo entrega" },
                 { icon: Zap, value: "100%", label: "Con IA" },
-                { icon: Sparkles, value: "$197K", label: "Inversión CLP" }
+                { icon: Sparkles, value: "$490K", label: "Inversión CLP" }
               ].map((stat, index) => (
                 <div
                   key={index}

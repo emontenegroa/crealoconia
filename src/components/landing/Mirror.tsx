@@ -32,7 +32,7 @@ export default function Mirror() {
         </ul>
 
         <p className="reveal mt-12 font-display text-2xl sm:text-3xl font-bold">
-          Nosotros lo resolvemos en <span className="text-primary">48 horas</span>.
+          Nosotros lo resolvemos en <span className="text-primary">24 horas</span>.
         </p>
       </div>
     </section>

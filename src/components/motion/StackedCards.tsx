@@ -49,7 +49,7 @@ function Card({
       <motion.div
         style={{ scale: reduce ? 1 : scale }}
         className="relative w-full max-w-6xl origin-top"
-        initial={reduce ? false : { opacity: 0, y: 80 }}
+        initial={reduce ? false : { opacity: 1, y: 60 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}

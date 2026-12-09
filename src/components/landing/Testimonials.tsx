@@ -18,7 +18,7 @@ const items = [
     role: 'Consultora de RRHH',
     city: 'Concepción',
     initials: 'DP',
-    quote: 'En 48 horas tenía algo que mostrar. Lo más sorprendente: yo no toqué nada técnico. Solo respondí preguntas.',
+    quote: 'En 24 horas tenía algo que mostrar. Lo más sorprendente: yo no toqué nada técnico. Solo respondí preguntas.',
   },
 ];
 
