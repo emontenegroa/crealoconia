@@ -10,6 +10,7 @@ import { useFormPersistence } from "@/hooks/useFormPersistence";
 import RotatingText from "@/components/RotatingText";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import SeoHead from "@/components/SeoHead";
+import { OFFER_TITLE, OFFER_DESCRIPTION, PLAN_PRICE, PLAN_DESCRIPTION, TRUST_MESSAGE } from "@/lib/site-offer";
 import { useScrollReveal, useScrollRevealGroup } from "@/hooks/useScrollReveal";
 import { useCountUp } from "@/hooks/useCountUp";
 import MetricasDestacadas from "@/components/MetricasDestacadas";
@@ -218,7 +219,7 @@ const Landing1 = () => {
   const features = [{
     icon: Rocket,
     title: "Lanzamiento Rápido",
-    description: "Olvídate de procesos de meses. Tu web profesional lista y optimizada en horas."
+    description: "Olvídate de procesos de meses. Tu web profesional lista y optimizada en 24 horas."
   }, {
     icon: Sparkles,
     title: "Diseño IA + Humano",
@@ -238,8 +239,8 @@ const Landing1 = () => {
     description: "Copywriting persuasivo potenciado por IA que convierte visitantes curiosos en leads calificados."
   }, {
     icon: Bot,
-    title: "Asistente IA Propio",
-    description: "Recibes un Asistente IA configurado con la información de tu negocio, listo para generar contenido, campañas y textos de venta. Valor: $150.000. Incluido sin costo extra."
+    title: "Tu Equipo de Marketing IA",
+    description: "Recibes 4 asistentes IA configurados con la información de tu negocio para crear imágenes, textos, campañas y contenido. Incluidos en tu plan."
   }];
 
   const aiToolsIncluded = [{
@@ -269,8 +270,8 @@ const Landing1 = () => {
   }];
   return <div className="min-h-screen bg-background">
       <SeoHead
-        title="Tu Sitio Web con IA en 24 horas · $490.000 | CrealoconIA"
-        description="Tu sitio web profesional con IA en 24 horas por $490.000 CLP pago único: web, 4 asistentes de marketing IA, dominio y primer año de hosting. Primero lo ves, después pagas."
+        title={OFFER_TITLE}
+        description={OFFER_DESCRIPTION}
         path="/"
       />
       {/* Navbar */}
@@ -313,7 +314,7 @@ const Landing1 = () => {
         <div className="bg-primary/5 border-b border-primary/10 py-3">
           <div className="container mx-auto px-6 text-center">
             <p className="text-sm text-muted-foreground">
-              <span className="font-semibold text-foreground">+12 negocios ya tienen su sitio con IA</span> —{" "}
+              <span className="font-semibold text-foreground">{TRUST_MESSAGE}</span> —{" "}
               <a href="/clientes" className="text-primary hover:underline font-medium inline-flex items-center gap-1">
                 Ver proyectos reales →
               </a>
@@ -541,9 +542,9 @@ const Landing1 = () => {
           <div className="max-w-2xl mx-auto text-center">
             <div className="bg-card border border-primary/30 rounded-2xl p-8 md:p-12 shadow-lg shadow-primary/10">
               <span className="text-sm font-semibold text-primary uppercase tracking-wider mb-4 block">Inversión única</span>
-              <div className="text-5xl md:text-6xl font-bold text-foreground mb-4">$490.000 <span className="text-2xl text-muted-foreground font-normal">CLP</span></div>
+              <div className="text-5xl md:text-6xl font-bold text-foreground mb-4">{PLAN_PRICE} <span className="text-2xl text-muted-foreground font-normal">CLP</span></div>
               <p className="text-muted-foreground text-lg mb-6">
-                Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000. Sin costos ocultos.
+                {PLAN_DESCRIPTION} Sin costos ocultos.
               </p>
               <div className="bg-primary/10 border border-primary/20 rounded-xl p-4">
                 <p className="text-primary font-semibold">

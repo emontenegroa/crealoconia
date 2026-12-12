@@ -12,6 +12,8 @@ import { useFormHandler } from '@/hooks/useFormHandler';
 import { useStepNavigation } from '@/hooks/useStepNavigation';
 import { useReveal } from '@/hooks/useReveal';
 
+import SeoHead from '@/components/SeoHead';
+import { OFFER_TITLE, OFFER_DESCRIPTION } from '@/lib/site-offer';
 import Nav from '@/components/landing/Nav';
 import Hero from '@/components/landing/Hero';
 import Mirror from '@/components/landing/Mirror';
@@ -137,6 +139,7 @@ const Index = () => {
         </div>
       ) : !showFullForm && !showResults && !isGenerating ? (
         <>
+          <SeoHead title={OFFER_TITLE} description={OFFER_DESCRIPTION} path="/index" />
           <Nav onCta={startFlow} />
           <main>
             <Hero onPrimary={startFlow} />

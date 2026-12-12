@@ -43,8 +43,8 @@ const slides: Slide[] = [
     title: "CreaLoconIA",
     subtitle: "La solución integral",
     content: [
-      "Sitio web creado con IA en minutos",
-      "Asistente de contenido personalizado",
+      "Sitio web creado con IA en 24 horas",
+      "Equipo de marketing IA: 4 asistentes",
       "Mentoría 1:1 para implementación",
       "Sin conocimientos técnicos"
     ],
@@ -78,7 +78,7 @@ const slides: Slide[] = [
     type: 'stats',
     title: "Resultados reales",
     content: [
-      "50+ páginas web creadas",
+      "+12 negocios ya tienen su sitio con IA",
       "24 horas tiempo de entrega",
       "100% potenciado con IA",
       "$490.000 CLP pago único"
@@ -91,7 +91,7 @@ const slides: Slide[] = [
     type: 'cta',
     title: "Ve tu sitio web",
     subtitle: "antes de pagar",
-    highlight: "Completa el formulario y descubre cómo queda tu web hoy mismo. Sin compromiso.",
+    highlight: "Completa el formulario y descubre cómo queda tu web en 24 horas. Sin compromiso.",
     gradient: "from-violet-600 via-purple-600 to-fuchsia-600",
     duration: 6000
   }
@@ -239,11 +239,6 @@ const VideoPresentation = () => {
           <div className="text-center space-y-8 animate-fade-in max-w-3xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-white">{slide.title}</h2>
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
-              <div className="flex justify-center mb-4">
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <Star key={star} className="w-6 h-6 fill-yellow-400 text-yellow-400" />
-                ))}
-              </div>
               <blockquote className="text-xl md:text-2xl text-white/90 italic mb-6">
                 {slide.highlight}
               </blockquote>
@@ -258,10 +253,10 @@ const VideoPresentation = () => {
             <h2 className="text-4xl md:text-5xl font-bold text-white">{slide.title}</h2>
             <div className="grid grid-cols-2 gap-6 max-w-2xl mx-auto">
               {[
-                { icon: Users, value: "50+", label: "Páginas creadas" },
-                { icon: Clock, value: "24h", label: "Tiempo entrega" },
+                { icon: Users, value: "+12", label: "negocios ya tienen su sitio con IA" },
+                { icon: Clock, value: "24", label: "horas para tu sitio web" },
                 { icon: Zap, value: "100%", label: "Con IA" },
-                { icon: Sparkles, value: "$490K", label: "Inversión CLP" }
+                { icon: Sparkles, value: "$490.000", label: "CLP · pago único" }
               ].map((stat, index) => (
                 <div
                   key={index}

@@ -24,7 +24,7 @@ const ImprovedFAQ = () => {
             ¿Cuánto cuesta crear un sitio web con CrealoconIA en Chile?
           </AccordionTrigger>
           <AccordionContent className="px-6 pb-4 text-muted-foreground">
-            <p><strong>El precio es de $390.000 CLP como pago único, sin suscripciones mensuales.</strong> Esto incluye tu sitio web profesional publicado, dominio .com o .cl, hosting por 2 años completos, asistente IA personalizado y mentoría 1:1 con Esteban Montenegro.</p>
+            <p><strong>El precio es de $490.000 CLP como pago único.</strong> Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.</p>
             <p className="mt-2">Comparado con una agencia tradicional que cobra entre $800.000 y $2.000.000 CLP y tarda semanas, CrealoconIA entrega en 24 horas a una fracción del costo.</p>
           </AccordionContent>
         </AccordionItem>
@@ -44,8 +44,8 @@ const ImprovedFAQ = () => {
             ¿Cuánto tiempo toma tener mi sitio web listo?
           </AccordionTrigger>
           <AccordionContent className="px-6 pb-4 text-muted-foreground">
-            <p><strong>En 24 horas máximo tienes tu propuesta de sitio web completa para revisar.</strong> Si decides publicar, la configuración final con dominio propio y hosting toma unas horas adicionales, que coordinamos durante la mentoría.</p>
-            <p className="mt-2">Por ejemplo, una nutricionista completó el quiz un lunes a las 10am y el martes a mediodía ya estaba revisando su sitio terminado con nosotros.</p>
+            <p><strong>En 24 horas máximo tienes tu propuesta de sitio web completa para revisar.</strong> Incluye la configuración de tu dominio y hosting, que coordinamos contigo.</p>
+            <p className="mt-2">Por ejemplo, una nutricionista completó el quiz un lunes a las 10am y el martes a las 10am ya estaba revisando su sitio terminado con nosotros.</p>
           </AccordionContent>
         </AccordionItem>
 
@@ -105,7 +105,7 @@ const ImprovedFAQ = () => {
           </AccordionTrigger>
           <AccordionContent className="px-6 pb-4 text-muted-foreground">
             <p><strong>CrealoconIA combina inteligencia artificial con estrategia de marketing, algo que las agencias tradicionales no hacen.</strong> No solo entregamos un sitio bonito: entregamos textos que convierten, estructura optimizada para ventas, y mentoría personalizada.</p>
-            <p className="mt-2">Una agencia tradicional cobra entre $800.000 y $2.000.000 CLP, tarda semanas y te entrega un sitio sin estrategia de conversión. Con CrealoconIA tienes todo en 24 horas por $390.000 CLP.</p>
+            <p className="mt-2">Una agencia tradicional cobra entre $800.000 y $2.000.000 CLP, tarda semanas y te entrega un sitio sin estrategia de conversión. Con CrealoconIA tienes todo en 24 horas por $490.000 CLP.</p>
           </AccordionContent>
         </AccordionItem>
 

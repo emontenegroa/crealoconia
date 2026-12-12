@@ -49,8 +49,8 @@ const TransparentPricing = () => {
             </div>
             <CardHeader className="text-center pt-8">
               <CardTitle className="text-2xl text-primary">Página Web Publicada</CardTitle>
-              <div className="text-4xl font-bold text-primary">$197.000 CLP</div>
-              <div className="text-sm text-muted-foreground mt-2">Funciona por 2 años completos</div>
+              <div className="text-4xl font-bold text-primary">$490.000 CLP</div>
+              <div className="text-sm text-muted-foreground mt-2">Pago único. Primer año de hosting y mantención incluidos. Renovación anual desde el segundo año: $245.000.</div>
             </CardHeader>
             <CardContent>
               <ul className="space-y-3 mb-4">

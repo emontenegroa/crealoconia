@@ -26,7 +26,7 @@ const Landing3 = () => {
   }, []);
 
   const handleSchedule = () => {
-    window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%204%20horas%3F', '_blank');
+    window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%2024%20horas%3F', '_blank');
   };
 
   return (
@@ -81,7 +81,7 @@ const Landing3 = () => {
           </div>
           <p className="text-muted-foreground max-w-2xl mx-auto mb-6">
             Tu sitio web profesional ha sido creado y está esperando por ti. 
-            Además, recibirás en tu correo el asistente de contenido con IA para crear publicaciones efectivas.
+            Además, recibirás en tu correo las indicaciones para usar tu equipo de marketing IA con 4 asistentes.
           </p>
           <div className="bg-primary/10 border border-primary/20 rounded-lg p-4 max-w-xl mx-auto">
             <p className="text-primary text-sm md:text-base flex items-center gap-2 justify-center">
@@ -167,7 +167,7 @@ const Landing3 = () => {
                 <Sparkles className="w-6 h-6 text-primary" />
               </div>
               <h3 className="text-lg font-bold text-foreground mb-2">
-                Tu asistente de contenido listo para usar
+                Tu equipo de marketing IA (4 asistentes) listo para usar
               </h3>
             </div>
 
@@ -225,7 +225,7 @@ const Landing3 = () => {
           <p>esteban@crealoconia.com</p>
           <Button
             variant="outline"
-            onClick={() => window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%204%20horas%3F', '_blank')}
+            onClick={() => window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%2024%20horas%3F', '_blank')}
             className="mt-4 border-border text-muted-foreground hover:bg-secondary hover:text-foreground">
 
             WhatsApp: +56 9 6124 9991

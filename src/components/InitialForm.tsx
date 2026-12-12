@@ -65,7 +65,7 @@ const InitialForm = ({
             </Button>
             
             <p className="text-center text-sm text-gray-600">
-              ✅ Propuesta inicial 100% gratuita • ⚡ Resultados en 4 horas
+              ✅ Propuesta inicial 100% gratuita • ⚡ Resultados en 24 horas
             </p>
           </div>
 

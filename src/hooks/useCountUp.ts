@@ -10,7 +10,7 @@ import { useEffect, useRef, useState } from "react";
 
 export function useCountUp(target: number, durationMs = 1500) {
   const ref = useRef<HTMLElement>(null);
-  const [value, setValue] = useState(0);
+  const [value, setValue] = useState(target);
   const started = useRef(false);
 
   useEffect(() => {

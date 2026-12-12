@@ -5,7 +5,7 @@ const features = [
   {
     icon: Rocket,
     title: "Lanzamiento Rápido",
-    description: "Olvídate de procesos de meses. Tu web profesional lista y optimizada en horas."
+    description: "Olvídate de procesos de meses. Tu web profesional lista y optimizada en 24 horas."
   },
   {
     icon: Sparkles,
@@ -15,7 +15,7 @@ const features = [
   {
     icon: CreditCard,
     title: "Pago Único",
-    description: "Sin suscripciones mensuales ocultas. Pagas por tu activo digital una sola vez."
+    description: "Sin costos ocultos. Pagas por tu sitio una sola vez."
   }
 ];
 

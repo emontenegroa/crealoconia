@@ -15,7 +15,7 @@ const pasos: StackStep[] = [
   {
     icon: Sparkles,
     eyebrow: "Paso 2 — Construimos con IA",
-    title: "Tu sitio cobra vida en horas",
+    title: "Tu sitio cobra vida en 24 horas",
     body: "Combinamos IA y diseño humano para armar una web profesional, con copy que vende y estructura que convierte.",
     image: "/ejemplos/despliega.png",
   },
@@ -30,7 +30,7 @@ const pasos: StackStep[] = [
     icon: Rocket,
     eyebrow: "Paso 4 — Escalas con tu equipo IA",
     title: "Marketing automático incluido",
-    body: "Te llevas un asistente de IA configurado para generar contenido, campañas y textos de venta para tu negocio.",
+    body: "Te llevas 4 asistentes de IA configurados para generar imágenes, contenido, campañas y textos de venta para tu negocio.",
     image: "/ejemplos/escala-humana.png",
   },
 ];
@@ -77,7 +77,7 @@ export default function ComoTrabajamos() {
       <div className="relative mt-24 overflow-hidden">
         <Reveal className="text-center mb-10">
           <p className="text-sm uppercase tracking-widest text-muted-foreground">
-            Más de 50 proyectos entregados
+            +12 negocios ya tienen su sitio con IA
           </p>
         </Reveal>
         <div className="space-y-6">

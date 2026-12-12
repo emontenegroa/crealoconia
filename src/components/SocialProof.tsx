@@ -12,7 +12,7 @@ const SocialProof = () => {
           </div>
           <div>
             <p className="text-gray-900 font-semibold text-lg">Sin perder tiempo</p>
-            <p className="text-gray-600">Web en 48 horas</p>
+            <p className="text-gray-600">Web en 24 horas</p>
           </div>
         </div>
       </div>

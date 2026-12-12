@@ -30,9 +30,9 @@ const FinalCTASection = () => {
               <li>• Sitio web de muestra: GRATIS</li>
               <li>• Textos de venta optimizados: INCLUIDOS</li>
               <li>• Diseño profesional: INCLUIDO</li>
-              <li>• Tiempo de generación: Minutos</li>
+              <li>• Tiempo de entrega: 24 horas</li>
               <li>• Solo pagas si te encanta el resultado</li>
-              <li>• <strong>Mejoras y publicación: Solo $197.000</strong></li>
+              <li>• <strong>Mejoras y publicación: Solo $490.000</strong></li>
             </ul>
           </div>
         </div>
@@ -66,7 +66,7 @@ const FinalCTASection = () => {
           </p>
           <p className="text-red-700 text-lg">
             Cada día que esperas es un día que pierdes clientes potenciales. 
-            Tu sitio web puede estar listo en minutos.
+            Tu sitio web puede estar listo en 24 horas.
           </p>
           <p className="text-red-900 font-bold text-lg mt-3">
             ¿Vas a seguir esperando el "momento perfecto" o vas a actuar HOY?

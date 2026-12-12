@@ -1,4 +1,5 @@
 import { ArrowRight, Check } from 'lucide-react';
+import { PLAN_PRICE, PLAN_DESCRIPTION } from '@/lib/site-offer';
 
 const features = [
   'Página profesional personalizada a tu práctica',
@@ -39,11 +40,11 @@ export default function Offer({ onCta }: { onCta: () => void }) {
 
             <div className="flex items-baseline gap-3 mb-2">
               <span className="font-display font-bold text-4xl sm:text-5xl text-primary tabular-nums">
-                $490.000
+                {PLAN_PRICE}
               </span>
               <span className="text-sm text-muted-foreground">CLP · pago único</span>
             </div>
-            <p className="text-sm text-muted-foreground mb-4">Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.</p>
+            <p className="text-sm text-muted-foreground mb-4">{PLAN_DESCRIPTION}</p>
             <p className="text-sm text-muted-foreground mb-8">
               ⚠ Solo <span className="text-foreground font-medium">5 lugares</span> disponibles esta semana.
             </p>

@@ -36,7 +36,7 @@ const HowItWorks = () => {
           </div>
           <div>
             <h3 className="font-bold text-gray-900 mb-3 text-xl">Generamos tu sitio web profesional</h3>
-            <p className="text-gray-700 text-lg leading-relaxed">Con tus respuestas generamos internamente la primera versión de tu sitio web. Normalmente lo tenemos listo en minutos, aunque dependiendo de la demanda puede tardar hasta un máximo de 4 horas. Nuestro equipo revisa y ajusta cada sitio antes de enviártelo, para garantizarte una base profesional, no una plantilla genérica. Cuando tu sitio esté listo, recibirás por email la URL para que lo revises y valides.</p>
+            <p className="text-gray-700 text-lg leading-relaxed">Con tus respuestas generamos internamente la primera versión de tu sitio web. Lo tienes listo en 24 horas. Nuestro equipo revisa y ajusta cada sitio antes de enviártelo, para garantizarte una base profesional, no una plantilla genérica. Cuando tu sitio esté listo, recibirás por email la URL para que lo revises y valides.</p>
           </div>
         </div>
       </div>

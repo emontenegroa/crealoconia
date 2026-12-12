@@ -20,9 +20,9 @@ const ImportantNotice = () => {
           <p className="text-lg text-gray-700 mb-4">
             👉 Si el sitio te convence y quieres publicarlo, avanzamos con una sesión de modificación y actualización para dejarlo afinado a tus necesidades.
             <br />
-            Esa sesión, junto con la publicación en un dominio propio .com o .cl, tiene un valor de <strong>$197.000 CLP</strong>.
+            Esa sesión, junto con la publicación en un dominio propio .com o .cl, tiene un valor de <strong>$490.000 CLP</strong>.
             <br />
-            <span className="text-sm text-gray-600">(El valor no incluye el costo del dominio, ya que depende de la extensión y proveedor que elijas).</span>
+            <span className="text-sm text-gray-600">Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.</span>
           </p>
           <p className="text-lg text-gray-700 mb-4">
             📝 <strong>Importante:</strong> este proceso está pensado para personas que realmente quieran acceder a su sitio web.

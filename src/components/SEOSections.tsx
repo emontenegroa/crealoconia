@@ -53,16 +53,16 @@ export const WhatIncludesSection = () => {
   const includes = [
     "Creación de sitio web profesional con inteligencia artificial en 24 horas",
     "Textos de venta optimizados para buscadores (SEO) y motores de IA",
-    "Asistente IA personalizado para generar contenido, campañas y textos",
+    "Equipo de marketing IA: 4 asistentes para contenido, imágenes, campañas y textos",
     "Mentoría 1:1 con Esteban Montenegro para ajustar tu estrategia digital",
-    "Hosting incluido por 2 años con dominio .com o .cl configurado",
+    "Dominio .com o .cl + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.",
   ];
 
   return (
     <section className="py-20 bg-secondary/30" aria-labelledby="que-incluye">
       <div className="container mx-auto px-6 lg:px-12 max-w-4xl">
         <h2 id="que-incluye" className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">
-          ¿Qué incluye CrealoconIA por $390.000 CLP?
+          ¿Qué incluye CrealoconIA por $490.000 CLP?
         </h2>
         <ul className="space-y-4">
           {includes.map((item, index) => (
@@ -147,7 +147,7 @@ export const SEOFAQSection = () => {
   const faqs = [
     {
       question: "¿Cuánto cuesta crear un sitio web con IA en Chile?",
-      answer: "CrealoconIA ofrece sitios web profesionales por $390.000 CLP como pago único. Incluye sitio web, dominio, hosting 2 años, asistente IA y mentoría 1:1. Sin suscripciones mensuales."
+      answer: "CrealoconIA ofrece sitios web profesionales por $490.000 CLP como pago único. Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000. Sin costos ocultos."
     },
     {
       question: "¿Necesito saber de tecnología para usar CrealoconIA?",

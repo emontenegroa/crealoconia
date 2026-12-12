@@ -17,9 +17,9 @@ const FAQ = () => {
               👉 Si el sitio te convence y quieres publicarlo, avanzamos con una sesión de modificación y actualización para dejarlo afinado a tus necesidades.
             </p>
             <p>
-              Esa sesión, junto con la publicación de tu sitio en un dominio propio .com o .cl, tiene un valor de $197.000 CLP.
+              Esa sesión, junto con la publicación de tu sitio en un dominio propio .com o .cl, tiene un valor de $490.000 CLP.
               <br />
-              <span className="text-sm text-gray-600">(El valor no incluye el costo del dominio, ya que depende de la extensión y proveedor que elijas).</span>
+              <span className="text-sm text-gray-600">Incluye sitio web profesional + tu equipo de marketing IA (4 asistentes) + dominio + primer año de hosting y mantención. Desde el segundo año, renovación anual de $245.000.</span>
             </p>
           </AccordionContent>
         </AccordionItem>
@@ -61,7 +61,7 @@ const FAQ = () => {
           <AccordionContent className="px-6 pb-4 text-gray-700">
             <ul className="space-y-2">
               <li><strong>Super Prompt IA para ChatGPT:</strong> Inmediato en tu email</li>
-              <li><strong>Sitio web funcionando:</strong> Máximo 4 horas</li>
+              <li><strong>Sitio web funcionando:</strong> En 24 horas</li>
               <li><strong>Soporte y ajustes:</strong> Disponible desde el primer día</li>
             </ul>
           </AccordionContent>

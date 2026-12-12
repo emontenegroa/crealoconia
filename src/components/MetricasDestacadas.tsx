@@ -5,6 +5,7 @@
 
 import { useCountUp } from "@/hooks/useCountUp";
 import { motion } from "framer-motion";
+import { SITE_OFFER } from "@/lib/site-offer";
 
 interface Metrica {
   valor: number;
@@ -14,9 +15,9 @@ interface Metrica {
 }
 
 const metricas: Metrica[] = [
-  { valor: 50, sufijo: "+", label: "Sitios y apps entregados" },
-  { valor: 12, sufijo: "+", label: "Negocios con web IA activa" },
-  { valor: 24, sufijo: "h", label: "Tiempo de lanzamiento" },
+  { valor: SITE_OFFER.trustedBusinessCount, prefijo: "+", label: "negocios ya tienen su sitio con IA" },
+  { valor: SITE_OFFER.assistantCount, label: "Asistentes de marketing IA incluidos" },
+  { valor: SITE_OFFER.deliveryHours, label: "horas para tu sitio web" },
   { valor: 100, sufijo: "%", label: "Construido con IA + humano" },
 ];
 

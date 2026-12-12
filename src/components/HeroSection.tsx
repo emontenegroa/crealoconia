@@ -55,7 +55,7 @@ const HeroSection = ({
               </Button>
               <Button 
                 className="bg-foreground text-background hover:bg-foreground/90 text-sm px-5"
-                onClick={() => window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%204%20horas%3F', '_blank')}
+                onClick={() => window.open('https://wa.me/56945487423?text=HeY%20como%20es%20eso%20de%20que%20creas%20paginas%20web%20en%2024%20horas%3F', '_blank')}
               >
                 Contacto
               </Button>
@@ -83,7 +83,7 @@ const HeroSection = ({
                 <RotatingText texts={audienceTypes} interval={3000} />
                 <br />
                 <span className="text-foreground">Lanza tu Web Profesional en </span>
-                <span className="text-gradient-primary">4 Horas</span>
+                <span className="text-gradient-primary">24 Horas</span>
                 <span className="text-foreground">,</span>
                 <br />
                 <span className="text-foreground">No en 4 Meses.</span>
@@ -95,27 +95,7 @@ const HeroSection = ({
             </div>
 
             {/* Social Proof */}
-            <div className="flex items-center gap-4">
-              <div className="flex -space-x-3">
-                {[1, 2, 3].map((i) => (
-                  <div key={i} className="w-10 h-10 rounded-full bg-secondary border-2 border-background flex items-center justify-center">
-                    <User className="w-5 h-5 text-muted-foreground" />
-                  </div>
-                ))}
-                <div className="w-10 h-10 rounded-full bg-primary/20 border-2 border-background flex items-center justify-center">
-                  <span className="text-xs font-bold text-primary">+150</span>
-                </div>
-              </div>
-              <div>
-                <p className="text-sm font-semibold text-foreground">Profesionales activos</p>
-                <div className="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map((i) => (
-                    <Star key={i} className="w-4 h-4 fill-primary text-primary" />
-                  ))}
-                  <span className="text-sm text-muted-foreground ml-1">(4.9/5)</span>
-                </div>
-              </div>
-            </div>
+            <p className="text-sm font-semibold text-foreground">+12 negocios ya tienen su sitio con IA</p>
 
             {/* Feature Pills */}
             <div className="flex flex-wrap gap-3">
